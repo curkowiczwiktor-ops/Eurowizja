@@ -204,6 +204,24 @@ section {
   box-shadow: 0 12px 25px rgba(37, 99, 235, 0.2);
 }
 
+.first-section {
+  align-items: flex-start;
+}
+
+.image-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 360px;
+  max-width: 40%;
+  flex-shrink: 0;
+}
+
+.image-stack .side-image {
+  width: 100%;
+  max-width: 100%;
+}
+
 footer {
   background: #1f2937;
   color: #ecf0f1;
@@ -219,6 +237,11 @@ footer {
   .z-obrazem,
   .z-obrazem.reverse {
     flex-direction: column;
+  }
+
+  .image-stack {
+    width: 100%;
+    max-width: 100%;
   }
 
   .side-image {
